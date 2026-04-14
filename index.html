@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>DANDYS WORLD</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#a83a3a;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+td{
+border:5px solid #061d69;
+padding:15px;
+vertical-align:top;
+}
+
+/* HEADER */
+.header{
+background:#032f6d;
+color:white;
+font-size:32px;
+text-align:center;
+padding:30px;
+}
+
+/* MENU */
+.menu{
+background:#2c5282;
+color:white;
+width:200px;
+}
+
+.menu a{
+display:block;
+color:white;
+text-decoration:none;
+padding:10px;
+margin:5px 0;
+background:#3b6aa0;
+border-radius:5px;
+}
+
+.menu a:hover{
+background:#1f3a5f;
+}
+
+/* BANNER */
+.banner img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:8px;
+}
+
+/* GALERIA */
+.galeria{
+display:flex;
+gap:10px;
+}
+
+.galeria img{
+width:50%;
+border-radius:6px;
+}
+
+/* PUBLICIDAD */
+.publicidad img{
+width:100%;
+border-radius:6px;
+}
+
+/* CONTENIDO */
+.contenido{
+background:white;
+color:black;
+}
+
+/* VIDEO */
+.video iframe{
+width:100%;
+height:250px;
+border-radius:8px;
+}
+
+/* NOTICIAS */
+.noticias{
+display:flex;
+gap:10px;
+}
+
+.noticia{
+background:#fff3cd;
+padding:10px;
+border-radius:8px;
+width:100%;
+text-align:center;
+}
+
+.noticia a{
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+
+/* FOOTER */
+.footer{
+background:#1f3a5f;
+color:white;
+text-align:center;
+font-size:14px;
+padding:20px;
+}
+
+h2{
+margin-top:0;
+}
+</style>
+</head>
+
+<body>
+
+<table>
+
+<!-- HEADER -->
+<tr>
+<td colspan="5" class="header">DANDYS WORLD</td>
+</tr>
+
+<!-- MENU + BANNER -->
+<tr>
+<td rowspan="4" class="menu">
+<a href="#">Inicio</a>
+<a href="#">Toons</a>
+<a href="#">Lore</a>
+<a href="#">Galeria</a>
+</td>
+
+<td colspan="4" class="banner">
+<img src="img/banner.jpg" alt="Banner">
+</td>
+</tr>
+
+<!-- GALERIA + PUBLICIDAD -->
+<tr>
+<td colspan="2">
+<div class="galeria">
+<img src="img/Foto1.webp">
+<img src="img/Foto2.webp">
+</div>
+</td>
+
+<td class="publicidad">
+<img src="img/publicidad1.jpg" alt="Anuncio">
+</td>
+
+<td class="publicidad">
+<img src="img/publicidad2.jpg" alt="Anuncio">
+</td>
+</tr>
+
+<!-- CONTENIDO + VIDEO -->
+<tr>
+<td colspan="2" class="contenido">
+<h2>Contenido principal</h2>
+<p>
+Dandy’s World es un juego donde el jugador comienza en un lobby y elige un personaje llamado Toon, con el que puede explorar diferentes opciones como personalizar skins, comprar objetos o entrar a partidas mediante ascensores. Antes de iniciar cada partida, los jugadores pueden prepararse comprando objetos y ajustando su equipamiento. Una vez dentro, el juego genera mapas por pisos donde aparecen máquinas y enemigos llamados Twisteds. El objetivo principal es sobrevivir y avanzar completando máquinas mediante la extracción de Icor, lo que puede incluir pruebas de habilidad que requieren rapidez y precisión para no alertar a los enemigos.
+</p>
+</td>
+
+<td colspan="2" class="video">
+<iframe width="300" height="200"
+       <video src="video/tutorial.mp4" controls></video>
+      frameborder="0" allowfullscreen
+></iframe>
+></iframe>
+</td>
+</tr>
+
+<!-- NOTICIAS -->
+<tr>
+<td colspan="4">
+<div class="noticias">
+
+<div class="noticia">
+<a href="https://www.roblox.com/es/events/4324810747306705506" target="_blank">Nuevas skins</a>
+<p>Consiguelas cuanto antes</p>
+</div>
+
+<div class="noticia">
+<a href="https://www.roblox.com/es/events/72145272842224274" target="_blank">Los toons de pascua están aqui</a>
+<p>Obten la busqueda de todos</p>
+</div>
+
+<div class="noticia">
+<a href="https://www.roblox.com/es/games/16116270224/Dandys-World" target="_blank">Juega Dandys World ahora</a>
+<p>Haz click en el enlace para acceder</p>
+</div>
+
+<div class="noticia">
+<a href="https://dandysworld.gg/?srsltid=AfmBOooyJAiOTX0UtEjvjhMvwh2wifZGwLlJBTkCBhC-J2wO37MXvymS" target="_blank">Nueva mercancía aquí</a>
+<p>Aprovecha los descuentos</p>
+</div>
+
+</div>
+</td>
+</tr>
+
+<!-- FOOTER -->
+<tr>
+<td colspan="5" class="footer">
+<p>© 2026 Dandys World Fan Page por Laila Flores Alejandro</p>
+<p>PREFECO Prof Augusto Hernandez Olivé 2/18 Paraíso Tab</p>
+</td>
+</tr>
+</table>
+
+</body>
+</html>
